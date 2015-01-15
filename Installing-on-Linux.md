@@ -1,7 +1,7 @@
 Checkout libo & make sure you are on the right branch:
 
 ```
-$ git clone <libo>
+$ git clone https://github.com/CNMAT/libo.git
 $ git fetch
 $ git checkout libo-linux
 ```
