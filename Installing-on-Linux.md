@@ -45,7 +45,7 @@ If this happens, simply run `make linux` again.
 
 ### Issues
 
-On the Intel NUC, `libfl.a` library used by flex was installed to `/usr/lib/x86_64-linux-gnu/libfl.a` - if during the linking step, `libfl.a` is not found in spite of flex being installed, you can find it and create a symbolic link as follows:
+On the Ununto Studio 14.04.1 64-bit running on an Intel NUC, `libfl.a` library used by flex was installed to `/usr/lib/x86_64-linux-gnu/libfl.a` - if during the linking step, `libfl.a` is not found in spite of flex being installed, you can find it and create a symbolic link as follows:
 
 ```
 $ sudo find / -name libfl.a -print
